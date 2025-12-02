@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I’m Bilal👋
 
-<!--
-**Bilal-Anarwala/Bilal-Anarwala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Who am I  
+I am a cloud engineer with a B.S. in Cybersecurity. I am actively building my skills and portfolio in cloud engineering, DevOps, and cybersecurity.
 
-Here are some ideas to get you started:
+## What I’m working on  
+- Developing and managing cloud infrastructure. Managing AWS services (EC2, Systems Manager, Application Migration Service, etc.), security hardening, vulnerability remediation, and patch management.  
+- Building side-projects that showcase my scripting, automation, and infrastructure-as-code skills.  
+- Preparing for a transition into cybersecurity-focused roles (threat detection, incident response, cloud security) leveraging my academic background and interest.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools / Technologies I use  
+- Cloud: AWS  
+- DevOps / Infrastructure: scripting, automation, infrastructure as code  
+- Programming / Scripting: Python (and other languages/tools as needed)  
+- Version control & collaboration: Git / GitHub  
+- Operating systems: Linux, MacOS, Windows
+
+## How to reach me  
+- LinkedIn: https://www.linkedin.com/in/bilalanarwala/  
