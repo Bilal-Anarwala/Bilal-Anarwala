@@ -1,4 +1,4 @@
-# Hi, I’m Bilal👋
+# Hi, I’m Bilal
 
 ## Who am I  
 I am a cloud engineer with a B.S. in Cybersecurity. I am actively building my skills and portfolio in cloud engineering, DevOps, and cybersecurity.
